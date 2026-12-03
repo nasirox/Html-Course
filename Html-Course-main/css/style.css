@@ -10,6 +10,7 @@ h1{
 ul {
     padding: 15px;
     list-style: none;
+    float: right;
 }
 ul li {
     padding: 5px;
@@ -39,7 +40,7 @@ a {
 }
 
 #header{ 
-    background-color: green;
+    background-color: rgb(47, 3, 129);
     height: 13vh;
 }
 
@@ -62,3 +63,13 @@ a {
     height: 10vh;
 }
 
+#logo-img{
+    width: 5vw;
+    padding: 10px;
+}
+
+.shafarik-regular {
+  font-family: "Shafarik", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}

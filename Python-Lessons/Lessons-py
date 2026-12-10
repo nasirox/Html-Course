@@ -1,0 +1,6 @@
+password = input()
+number = 10
+name = "Serj"
+print (type(name))
+password = input("Введите пароль: ")
+print(name + f"(number)")

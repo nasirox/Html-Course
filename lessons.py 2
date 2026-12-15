@@ -1,0 +1,49 @@
+x =5  # int
+y =5.45   # float
+name = "Mary"
+yes_no = True   # bool (False)
+"""
+>
+<>= -   больше или равно
+<=
+!=_ не равно
+== равно
+
+Логические операция
+
+  not and  or
+
+True and True .... = True   хоть один False = False
+False or False or True or True = True хоть один True = True
+
+"""
+
+
+
+
+h = float(input("Введите время суток :   "))
+
+
+if h >= 4 and h < 12:  #if 4 <= h < 12
+    print ("Доброе утро!")
+elif h >= 12 and h  < 17:
+    print("Добрый день")
+elif h >= 17 and h <24
+    print ("Добрый вечер")
+elif h >= 0 and h < 4: or h == 24:
+    print("Доброй ночи")
+else:
+    print("Время суток исчисляется от 0 до 24 часов. Вы ввели {h}")
+
+
+
+x = 11
+y = 12
+
+# print(x > y)
+#if x > y:
+#     print("x > y")
+# else:
+#     if x < y:
+#          print("x == y")
+#    else:
